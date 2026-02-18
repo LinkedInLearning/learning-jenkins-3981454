@@ -1,4 +1,4 @@
-package learningjenkins;
+package com.learningjenkins;
 
 /**
  * Hello world!
