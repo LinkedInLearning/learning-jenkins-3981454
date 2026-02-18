@@ -21,8 +21,9 @@ public class AppTest {
             // Call the main method
             App.main(new String[]{});
 
-            // Verify the output
-            assertEquals("Hello World!\n", outContent.toString());
+            // Verify the output using platform-independent line separator
+            String expected = "Hello World!" + System.lineSeparator();
+            assertEquals(expected, outContent.toString());
         } finally {
             // Restore System.out
             System.setOut(originalOut);
@@ -39,7 +40,8 @@ public class AppTest {
             App.main(new String[]{"arg1", "arg2"});
 
             // Verify the output (should be the same regardless of arguments)
-            assertEquals("Hello World!\n", outContent.toString());
+            String expected = "Hello World!" + System.lineSeparator();
+            assertEquals(expected, outContent.toString());
         } finally {
             // Restore System.out
             System.setOut(originalOut);
